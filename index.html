@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="it" data-bs-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Record Shelf · My favourite albums</title>
+    <title>Scaffale dei dischi · I miei album preferiti</title>
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
@@ -16,7 +16,7 @@
     <!-- Exercise 2: Bootstrap navbar with a link for each section -->
     <nav id="main-navbar" class="navbar navbar-expand-md sticky-top site-navbar">
       <div class="container">
-        <a class="navbar-brand" href="#home">Record Shelf</a>
+        <a class="navbar-brand" href="#home">Scaffale dei dischi</a>
         <button
           class="navbar-toggler"
           type="button"
@@ -24,15 +24,15 @@
           data-bs-target="#navbar-menu"
           aria-controls="navbar-menu"
           aria-expanded="false"
-          aria-label="Toggle navigation"
+          aria-label="Apri o chiudi il menu"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbar-menu">
           <ul class="navbar-nav ms-auto">
             <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="#favourites">Favourites</a></li>
-            <li class="nav-item"><a class="nav-link" href="#spotlight">Spotlight</a></li>
+            <li class="nav-item"><a class="nav-link" href="#favourites">Preferiti</a></li>
+            <li class="nav-item"><a class="nav-link" href="#spotlight">In primo piano</a></li>
           </ul>
         </div>
       </div>
@@ -42,15 +42,15 @@
       <div class="container">
         <div class="row">
           <div class="col-lg-8">
-            <p class="section-kicker">Record Shelf</p>
-            <h1 class="hero-title">Twelve albums I never get tired of</h1>
+            <p class="section-kicker">Scaffale dei dischi</p>
+            <h1 class="hero-title">Dodici album che non mi stancano mai</h1>
             <p class="lead hero-text">
-              From modal jazz to grunge, from disco to progressive rock: the records that made the
-              cut, plus a closer look at the one I keep coming back to.
+              Dal jazz modale al grunge, dalla disco al rock progressivo: i dischi che hanno superato
+              la selezione, più uno sguardo da vicino a quello che riascolto più spesso.
             </p>
             <div class="d-flex flex-wrap gap-3">
-              <a href="#favourites" class="btn btn-lg btn-accent">See the favourites</a>
-              <a href="#spotlight" class="btn btn-lg btn-outline-light">Open the spotlight</a>
+              <a href="#favourites" class="btn btn-lg btn-accent">Scopri i preferiti</a>
+              <a href="#spotlight" class="btn btn-lg btn-outline-light">L'album in primo piano</a>
             </div>
           </div>
         </div>
@@ -67,21 +67,21 @@
         <div class="container">
           <div class="row">
             <div class="col">
-              <p class="section-kicker">Favourites</p>
-              <h2 class="section-title">On repeat</h2>
+              <p class="section-kicker">Preferiti</p>
+              <h2 class="section-title">Sempre in cuffia</h2>
             </div>
           </div>
 
           <div class="row g-3 g-md-4">
             <div class="col-6 col-md-4 col-lg-3">
               <article class="card album-card h-100">
-                <img src="https://coverartarchive.org/release-group/f5093c06-23e3-404f-aeaa-40f72885ee3a/front-500" class="card-img-top album-cover" alt="Cover of The Dark Side of the Moon by Pink Floyd" width="500" height="500" loading="lazy" />
+                <img src="https://coverartarchive.org/release-group/f5093c06-23e3-404f-aeaa-40f72885ee3a/front-500" class="card-img-top album-cover" alt="Copertina di The Dark Side of the Moon (Pink Floyd)" width="500" height="500" loading="lazy" />
                 <div class="card-body">
                   <h3 class="album-title">The Dark Side of the Moon</h3>
                   <p class="album-artist">Pink Floyd · 1973</p>
                 </div>
                 <div class="card-footer album-meta">
-                  <span class="badge album-genre">Progressive rock</span>
+                  <span class="badge album-genre">Rock progressivo</span>
                   <time class="album-duration" datetime="PT42M54S">42:54</time>
                 </div>
               </article>
@@ -89,13 +89,13 @@
 
             <div class="col-6 col-md-4 col-lg-3">
               <article class="card album-card h-100">
-                <img src="https://coverartarchive.org/release-group/6b47c9a0-b9e1-3df9-a5e8-50a6ce0dbdbd/front-500" class="card-img-top album-cover" alt="Cover of A Night at the Opera by Queen" width="500" height="500" loading="lazy" />
+                <img src="https://coverartarchive.org/release-group/6b47c9a0-b9e1-3df9-a5e8-50a6ce0dbdbd/front-500" class="card-img-top album-cover" alt="Copertina di A Night at the Opera (Queen)" width="500" height="500" loading="lazy" />
                 <div class="card-body">
                   <h3 class="album-title">A Night at the Opera</h3>
                   <p class="album-artist">Queen · 1975</p>
                 </div>
                 <div class="card-footer album-meta">
-                  <span class="badge album-genre">Progressive rock</span>
+                  <span class="badge album-genre">Rock progressivo</span>
                   <time class="album-duration" datetime="PT43M8S">43:08</time>
                 </div>
               </article>
@@ -103,7 +103,7 @@
 
             <div class="col-6 col-md-4 col-lg-3">
               <article class="card album-card h-100">
-                <img src="https://coverartarchive.org/release-group/9162580e-5df4-32de-80cc-f45a8d8a9b1d/front-500" class="card-img-top album-cover" alt="Cover of Abbey Road by The Beatles" width="500" height="500" loading="lazy" />
+                <img src="https://coverartarchive.org/release-group/9162580e-5df4-32de-80cc-f45a8d8a9b1d/front-500" class="card-img-top album-cover" alt="Copertina di Abbey Road (The Beatles)" width="500" height="500" loading="lazy" />
                 <div class="card-body">
                   <h3 class="album-title">Abbey Road</h3>
                   <p class="album-artist">The Beatles · 1969</p>
@@ -117,7 +117,7 @@
 
             <div class="col-6 col-md-4 col-lg-3">
               <article class="card album-card h-100">
-                <img src="https://coverartarchive.org/release-group/2e61da88-39e9-3473-81d2-c964cb394952/front-500" class="card-img-top album-cover" alt="Cover of Led Zeppelin IV by Led Zeppelin" width="500" height="500" loading="lazy" />
+                <img src="https://coverartarchive.org/release-group/2e61da88-39e9-3473-81d2-c964cb394952/front-500" class="card-img-top album-cover" alt="Copertina di Led Zeppelin IV (Led Zeppelin)" width="500" height="500" loading="lazy" />
                 <div class="card-body">
                   <h3 class="album-title">Led Zeppelin IV</h3>
                   <p class="album-artist">Led Zeppelin · 1971</p>
@@ -131,7 +131,7 @@
 
             <div class="col-6 col-md-4 col-lg-3">
               <article class="card album-card h-100">
-                <img src="https://coverartarchive.org/release-group/f32fab67-77dd-3937-addc-9062e28e4c37/front-500" class="card-img-top album-cover" alt="Cover of Thriller by Michael Jackson" width="500" height="500" loading="lazy" />
+                <img src="https://coverartarchive.org/release-group/f32fab67-77dd-3937-addc-9062e28e4c37/front-500" class="card-img-top album-cover" alt="Copertina di Thriller (Michael Jackson)" width="500" height="500" loading="lazy" />
                 <div class="card-body">
                   <h3 class="album-title">Thriller</h3>
                   <p class="album-artist">Michael Jackson · 1982</p>
@@ -145,7 +145,7 @@
 
             <div class="col-6 col-md-4 col-lg-3">
               <article class="card album-card h-100">
-                <img src="https://coverartarchive.org/release-group/416bb5e5-c7d1-3977-8fd7-7c9daf6c2be6/front-500" class="card-img-top album-cover" alt="Cover of Rumours by Fleetwood Mac" width="500" height="500" loading="lazy" />
+                <img src="https://coverartarchive.org/release-group/416bb5e5-c7d1-3977-8fd7-7c9daf6c2be6/front-500" class="card-img-top album-cover" alt="Copertina di Rumours (Fleetwood Mac)" width="500" height="500" loading="lazy" />
                 <div class="card-body">
                   <h3 class="album-title">Rumours</h3>
                   <p class="album-artist">Fleetwood Mac · 1977</p>
@@ -159,7 +159,7 @@
 
             <div class="col-6 col-md-4 col-lg-3">
               <article class="card album-card h-100">
-                <img src="https://coverartarchive.org/release-group/1b022e01-4da6-387b-8658-8678046e4cef/front-500" class="card-img-top album-cover" alt="Cover of Nevermind by Nirvana" width="500" height="500" loading="lazy" />
+                <img src="https://coverartarchive.org/release-group/1b022e01-4da6-387b-8658-8678046e4cef/front-500" class="card-img-top album-cover" alt="Copertina di Nevermind (Nirvana)" width="500" height="500" loading="lazy" />
                 <div class="card-body">
                   <h3 class="album-title">Nevermind</h3>
                   <p class="album-artist">Nirvana · 1991</p>
@@ -173,13 +173,13 @@
 
             <div class="col-6 col-md-4 col-lg-3">
               <article class="card album-card h-100">
-                <img src="https://coverartarchive.org/release-group/b1392450-e666-3926-a536-22c65f834433/front-500" class="card-img-top album-cover" alt="Cover of OK Computer by Radiohead" width="500" height="500" loading="lazy" />
+                <img src="https://coverartarchive.org/release-group/b1392450-e666-3926-a536-22c65f834433/front-500" class="card-img-top album-cover" alt="Copertina di OK Computer (Radiohead)" width="500" height="500" loading="lazy" />
                 <div class="card-body">
                   <h3 class="album-title">OK Computer</h3>
                   <p class="album-artist">Radiohead · 1997</p>
                 </div>
                 <div class="card-footer album-meta">
-                  <span class="badge album-genre">Alternative rock</span>
+                  <span class="badge album-genre">Rock alternativo</span>
                   <time class="album-duration" datetime="PT53M21S">53:21</time>
                 </div>
               </article>
@@ -187,7 +187,7 @@
 
             <div class="col-6 col-md-4 col-lg-3">
               <article class="card album-card h-100">
-                <img src="https://coverartarchive.org/release-group/aa997ea0-2936-40bd-884d-3af8a0e064dc/front-500" class="card-img-top album-cover" alt="Cover of Random Access Memories by Daft Punk" width="500" height="500" loading="lazy" />
+                <img src="https://coverartarchive.org/release-group/aa997ea0-2936-40bd-884d-3af8a0e064dc/front-500" class="card-img-top album-cover" alt="Copertina di Random Access Memories (Daft Punk)" width="500" height="500" loading="lazy" />
                 <div class="card-body">
                   <h3 class="album-title">Random Access Memories</h3>
                   <p class="album-artist">Daft Punk · 2013</p>
@@ -201,13 +201,13 @@
 
             <div class="col-6 col-md-4 col-lg-3">
               <article class="card album-card h-100">
-                <img src="https://coverartarchive.org/release-group/8e8a594f-2175-38c7-a871-abb68ec363e7/front-500" class="card-img-top album-cover" alt="Cover of Kind of Blue by Miles Davis" width="500" height="500" loading="lazy" />
+                <img src="https://coverartarchive.org/release-group/8e8a594f-2175-38c7-a871-abb68ec363e7/front-500" class="card-img-top album-cover" alt="Copertina di Kind of Blue (Miles Davis)" width="500" height="500" loading="lazy" />
                 <div class="card-body">
                   <h3 class="album-title">Kind of Blue</h3>
                   <p class="album-artist">Miles Davis · 1959</p>
                 </div>
                 <div class="card-footer album-meta">
-                  <span class="badge album-genre">Modal jazz</span>
+                  <span class="badge album-genre">Jazz modale</span>
                   <time class="album-duration" datetime="PT45M34S">45:34</time>
                 </div>
               </article>
@@ -215,7 +215,7 @@
 
             <div class="col-6 col-md-4 col-lg-3">
               <article class="card album-card h-100">
-                <img src="https://coverartarchive.org/release-group/d3bc1a64-7561-3787-b680-0003aa50f8f1/front-500" class="card-img-top album-cover" alt="Cover of Back in Black by AC/DC" width="500" height="500" loading="lazy" />
+                <img src="https://coverartarchive.org/release-group/d3bc1a64-7561-3787-b680-0003aa50f8f1/front-500" class="card-img-top album-cover" alt="Copertina di Back in Black (AC/DC)" width="500" height="500" loading="lazy" />
                 <div class="card-body">
                   <h3 class="album-title">Back in Black</h3>
                   <p class="album-artist">AC/DC · 1980</p>
@@ -229,7 +229,7 @@
 
             <div class="col-6 col-md-4 col-lg-3">
               <article class="card album-card h-100">
-                <img src="https://coverartarchive.org/release-group/6eac2e57-ee50-36f8-b0c4-c4c847a2c098/front-500" class="card-img-top album-cover" alt="Cover of Back to Black by Amy Winehouse" width="500" height="500" loading="lazy" />
+                <img src="https://coverartarchive.org/release-group/6eac2e57-ee50-36f8-b0c4-c4c847a2c098/front-500" class="card-img-top album-cover" alt="Copertina di Back to Black (Amy Winehouse)" width="500" height="500" loading="lazy" />
                 <div class="card-body">
                   <h3 class="album-title">Back to Black</h3>
                   <p class="album-artist">Amy Winehouse · 2006</p>
@@ -249,8 +249,8 @@
         <div class="container">
           <div class="row">
             <div class="col">
-              <p class="section-kicker">Spotlight</p>
-              <h2 class="section-title">The album I keep coming back to</h2>
+              <p class="section-kicker">In primo piano</p>
+              <h2 class="section-title">L'album che riascolto più spesso</h2>
             </div>
           </div>
 
@@ -259,7 +259,7 @@
               <img
                 src="https://coverartarchive.org/release-group/f5093c06-23e3-404f-aeaa-40f72885ee3a/front-1200"
                 class="img-fluid spotlight-cover"
-                alt="Cover of The Dark Side of the Moon by Pink Floyd: a beam of white light split by a prism into a spectrum"
+                alt="Copertina di The Dark Side of the Moon (Pink Floyd): un raggio di luce bianca che un prisma scompone nei colori dello spettro"
                 width="1200"
                 height="1200"
               />
@@ -270,42 +270,42 @@
               <p class="spotlight-band">Pink Floyd</p>
 
               <div class="d-flex flex-wrap gap-2 mb-4">
-                <span class="badge album-genre">Progressive rock</span>
-                <span class="badge text-bg-secondary">1 March 1973</span>
+                <span class="badge album-genre">Rock progressivo</span>
+                <span class="badge text-bg-secondary">1º marzo 1973</span>
                 <span class="badge text-bg-secondary"><time datetime="PT42M54S">42:54</time></span>
-                <span class="badge text-bg-secondary">10 tracks</span>
+                <span class="badge text-bg-secondary">10 tracce</span>
               </div>
 
               <p>
-                Pink Floyd's eighth studio album started life on stage: the band developed it during
-                their live shows before recording it. It is a concept album about the pressures of their
-                life on the road and the mental health problems of former member Syd Barrett, and it
-                deals with conflict, greed, time, death and mental illness.
+                L'ottavo album in studio dei Pink Floyd è nato sul palco: la band lo ha sviluppato durante
+                i concerti prima di registrarlo. È un concept album sulle pressioni della vita in tour e sui
+                problemi di salute mentale dell'ex componente Syd Barrett, e parla di conflitto, avidità,
+                tempo, morte e malattia mentale.
               </p>
 
               <dl class="row spotlight-details">
-                <dt class="col-sm-3">Band</dt>
+                <dt class="col-sm-3">Formazione</dt>
                 <dd class="col-sm-9">David Gilmour, Roger Waters, Richard Wright, Nick Mason</dd>
-                <dt class="col-sm-3">Recorded</dt>
-                <dd class="col-sm-9">1972–1973 at EMI Studios (now Abbey Road Studios), London</dd>
-                <dt class="col-sm-3">Label</dt>
-                <dd class="col-sm-9">Harvest (UK), Capitol (US)</dd>
-                <dt class="col-sm-3">Producer</dt>
-                <dd class="col-sm-9">Pink Floyd, with engineer Alan Parsons</dd>
-                <dt class="col-sm-3">Cover</dt>
+                <dt class="col-sm-3">Registrazione</dt>
+                <dd class="col-sm-9">1972–1973 agli EMI Studios (oggi Abbey Road Studios), Londra</dd>
+                <dt class="col-sm-3">Etichetta</dt>
+                <dd class="col-sm-9">Harvest (Regno Unito), Capitol (Stati Uniti)</dd>
+                <dt class="col-sm-3">Produzione</dt>
+                <dd class="col-sm-9">Pink Floyd, con il tecnico del suono Alan Parsons</dd>
+                <dt class="col-sm-3">Copertina</dt>
                 <dd class="col-sm-9">Storm Thorgerson</dd>
-                <dt class="col-sm-3">Singles</dt>
+                <dt class="col-sm-3">Singoli</dt>
                 <dd class="col-sm-9">"Money" (1973), "Us and Them" (1974)</dd>
               </dl>
 
-              <h4 class="tracklist-title">Tracklist</h4>
+              <h4 class="tracklist-title">Tracce</h4>
               <ul class="list-group tracklist">
-                <li class="list-group-item tracklist-side">Side one · 19:19</li>
+                <li class="list-group-item tracklist-side">Lato A · 19:19</li>
                 <li class="list-group-item track">
                   <span class="track-number">1</span>
                   <div class="me-auto">
                     <div class="track-name">Speak to Me</div>
-                    <small class="text-body-secondary">Instrumental</small>
+                    <small class="text-body-secondary">Strumentale</small>
                   </div>
                   <time datetime="PT1M5S">1:05</time>
                 </li>
@@ -313,7 +313,7 @@
                   <span class="track-number">2</span>
                   <div class="me-auto">
                     <div class="track-name">Breathe (In the Air)</div>
-                    <small class="text-body-secondary">Vocals: David Gilmour</small>
+                    <small class="text-body-secondary">Voce: David Gilmour</small>
                   </div>
                   <time datetime="PT2M49S">2:49</time>
                 </li>
@@ -321,7 +321,7 @@
                   <span class="track-number">3</span>
                   <div class="me-auto">
                     <div class="track-name">On the Run</div>
-                    <small class="text-body-secondary">Instrumental</small>
+                    <small class="text-body-secondary">Strumentale</small>
                   </div>
                   <time datetime="PT3M45S">3:45</time>
                 </li>
@@ -329,7 +329,7 @@
                   <span class="track-number">4</span>
                   <div class="me-auto">
                     <div class="track-name">Time</div>
-                    <small class="text-body-secondary">Vocals: David Gilmour, Richard Wright</small>
+                    <small class="text-body-secondary">Voci: David Gilmour, Richard Wright</small>
                   </div>
                   <time datetime="PT6M53S">6:53</time>
                 </li>
@@ -337,16 +337,16 @@
                   <span class="track-number">5</span>
                   <div class="me-auto">
                     <div class="track-name">The Great Gig in the Sky</div>
-                    <small class="text-body-secondary">Vocals: Clare Torry</small>
+                    <small class="text-body-secondary">Voce: Clare Torry</small>
                   </div>
                   <time datetime="PT4M47S">4:47</time>
                 </li>
-                <li class="list-group-item tracklist-side">Side two · 23:35</li>
+                <li class="list-group-item tracklist-side">Lato B · 23:35</li>
                 <li class="list-group-item track">
                   <span class="track-number">6</span>
                   <div class="me-auto">
                     <div class="track-name">Money</div>
-                    <small class="text-body-secondary">Vocals: David Gilmour</small>
+                    <small class="text-body-secondary">Voce: David Gilmour</small>
                   </div>
                   <time datetime="PT6M22S">6:22</time>
                 </li>
@@ -354,7 +354,7 @@
                   <span class="track-number">7</span>
                   <div class="me-auto">
                     <div class="track-name">Us and Them</div>
-                    <small class="text-body-secondary">Vocals: David Gilmour</small>
+                    <small class="text-body-secondary">Voce: David Gilmour</small>
                   </div>
                   <time datetime="PT7M49S">7:49</time>
                 </li>
@@ -362,7 +362,7 @@
                   <span class="track-number">8</span>
                   <div class="me-auto">
                     <div class="track-name">Any Colour You Like</div>
-                    <small class="text-body-secondary">Instrumental</small>
+                    <small class="text-body-secondary">Strumentale</small>
                   </div>
                   <time datetime="PT3M26S">3:26</time>
                 </li>
@@ -370,7 +370,7 @@
                   <span class="track-number">9</span>
                   <div class="me-auto">
                     <div class="track-name">Brain Damage</div>
-                    <small class="text-body-secondary">Vocals: Roger Waters</small>
+                    <small class="text-body-secondary">Voce: Roger Waters</small>
                   </div>
                   <time datetime="PT3M46S">3:46</time>
                 </li>
@@ -378,12 +378,12 @@
                   <span class="track-number">10</span>
                   <div class="me-auto">
                     <div class="track-name">Eclipse</div>
-                    <small class="text-body-secondary">Vocals: Roger Waters</small>
+                    <small class="text-body-secondary">Voce: Roger Waters</small>
                   </div>
                   <time datetime="PT2M12S">2:12</time>
                 </li>
               </ul>
-              <p class="small text-body-secondary mt-2">All lyrics by Roger Waters.</p>
+              <p class="small text-body-secondary mt-2">Tutti i testi sono di Roger Waters.</p>
             </div>
           </div>
 
@@ -391,21 +391,21 @@
           <div class="row g-4 mt-2">
             <div class="col-md-4">
               <div class="fact-card h-100">
-                <p class="fact-number">45M+</p>
-                <p class="fact-text">copies sold worldwide by 2013: the best-selling album of the 1970s</p>
+                <p class="fact-number">45 mln+</p>
+                <p class="fact-text">copie vendute nel mondo entro il 2013: è l'album più venduto degli anni Settanta</p>
               </div>
             </div>
             <div class="col-md-4">
               <div class="fact-card h-100">
-                <p class="fact-number">~1,000</p>
-                <p class="fact-text">weeks on the US Billboard album chart, which it also topped</p>
+                <p class="fact-number">~1.000</p>
+                <p class="fact-text">settimane nella classifica Billboard degli album negli Stati Uniti, dove è arrivato anche primo</p>
               </div>
             </div>
             <div class="col-md-4">
               <div class="fact-card h-100">
                 <p class="fact-number">1999</p>
                 <p class="fact-text">
-                  inducted into the Grammy Hall of Fame; in 2012 the Library of Congress added it to the
+                  entra nella Grammy Hall of Fame; nel 2012 la Biblioteca del Congresso lo inserisce nel
                   National Recording Registry
                 </p>
               </div>
@@ -420,7 +420,7 @@
         <div class="row">
           <div class="col">
             <p class="mb-0">
-              Album details from <a href="https://en.wikipedia.org/">Wikipedia</a>, covers from the
+              Dati degli album da <a href="https://en.wikipedia.org/">Wikipedia</a>, copertine dal
               <a href="https://coverartarchive.org/">Cover Art Archive</a>.
             </p>
           </div>
