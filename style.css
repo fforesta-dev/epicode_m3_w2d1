@@ -1,0 +1,251 @@
+/*
+  Record Shelf: custom styles on top of Bootstrap 5.3 (dark theme).
+  The layout comes from the Bootstrap grid (container > row > col);
+  this file only adds colors, spacing and the album card component.
+*/
+
+:root {
+  --accent: #f5a524;
+  --accent-soft: rgba(245, 165, 36, 0.15);
+  --surface: #1b1e26;
+  --page: #111318;
+}
+
+html {
+  /* Keeps section titles visible under the sticky navbar when jumping from a link */
+  scroll-padding-top: 72px;
+}
+
+body {
+  background-color: var(--page);
+}
+
+/* Navbar */
+
+.site-navbar {
+  background-color: rgba(17, 19, 24, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.site-navbar .navbar-brand {
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.site-navbar .nav-link.active {
+  color: var(--accent);
+}
+
+/* Hero */
+
+.hero {
+  padding: 96px 0 72px;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(245, 165, 36, 0.18), transparent 45%),
+    linear-gradient(180deg, #1a1d25 0%, var(--page) 100%);
+}
+
+.hero-title {
+  font-size: clamp(2.2rem, 5vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.hero-text {
+  margin: 20px 0 32px;
+  color: var(--bs-secondary-color);
+}
+
+.btn-accent {
+  --bs-btn-color: #111;
+  --bs-btn-bg: var(--accent);
+  --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-color: #111;
+  --bs-btn-hover-bg: #ffb84a;
+  --bs-btn-hover-border-color: #ffb84a;
+  font-weight: 600;
+}
+
+/* Sections */
+
+.section {
+  padding: 72px 0;
+}
+
+.section-alt {
+  background-color: #161920;
+}
+
+.section-kicker {
+  margin-bottom: 4px;
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  margin-bottom: 32px;
+  font-weight: 800;
+}
+
+/*
+  Exercise 1: the album card component.
+  Every album on the page uses the same markup and these same rules.
+*/
+
+.album-card {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: var(--surface);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.album-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45);
+}
+
+.album-cover {
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+  background-color: #2a2e38;
+}
+
+.album-title {
+  margin-bottom: 4px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.album-artist {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--bs-secondary-color);
+}
+
+.album-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  background-color: transparent;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.85rem;
+}
+
+.album-genre {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.album-duration {
+  color: var(--bs-secondary-color);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Exercise 4: spotlight on one album */
+
+.spotlight-cover {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Side by side layout: the cover stays in view while scrolling through the tracklist */
+@media (min-width: 992px) {
+  .spotlight-cover {
+    position: sticky;
+    top: 96px;
+  }
+}
+
+.spotlight-title {
+  margin-bottom: 4px;
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  font-weight: 800;
+}
+
+.spotlight-band {
+  margin-bottom: 16px;
+  font-size: 1.25rem;
+  color: var(--accent);
+}
+
+.spotlight-details dt {
+  color: var(--bs-secondary-color);
+  font-weight: 600;
+}
+
+.tracklist-title {
+  margin: 8px 0 16px;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.tracklist .list-group-item {
+  background-color: var(--surface);
+}
+
+.tracklist-side {
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.track {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.track-number {
+  width: 24px;
+  color: var(--bs-secondary-color);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.track time {
+  color: var(--bs-secondary-color);
+  font-variant-numeric: tabular-nums;
+}
+
+.fact-card {
+  padding: 24px;
+  border-radius: 16px;
+  background-color: var(--surface);
+}
+
+.fact-number {
+  margin-bottom: 4px;
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.fact-text {
+  margin: 0;
+  color: var(--bs-secondary-color);
+}
+
+/* Footer */
+
+.site-footer {
+  padding: 32px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.9rem;
+  color: var(--bs-secondary-color);
+}
+
+.site-footer a {
+  color: var(--accent);
+}
